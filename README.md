@@ -84,7 +84,7 @@ Explorar → Posicionar Finn (luz) → Coletar blocos-dado (Al)
 
 | | |
 |---|---|
-| 🎮 Build jogável | *em breve — Itch.io* |
+| 🎮 Build jogável | https://ericsemcdev.itch.io/alongsideyou |
 | 📖 Wiki | [Documentação completa](../../wiki) |
 | 🗂️ Docs | [/docs](./docs) |
 
